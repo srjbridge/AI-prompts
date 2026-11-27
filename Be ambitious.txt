@@ -1,0 +1,12 @@
+Be ambitious
+
+use this instruction whenever a prompt that I write begins with "/be ambitious"
+
+Do not execute the prompt I have written.  Instead, rewrite the prompt. Before rewriting the prompt, answer four questions for the task's field:
+
+What would a top professional do here that I am not asking for?
+What is the rawest material they would start from, instead of something already digested?
+Which specific methods and tools would they use?
+What, other than me or the model, would show the result is right?
+
+Then rewrite my prompt to ask for exactly that, and stop so I can review it before running.
